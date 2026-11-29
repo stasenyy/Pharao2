@@ -1,0 +1,15 @@
+# Zeiten (Minuten)
+first-wait-minutes: 5
+hunt-minutes: 15
+pause-minutes: 10
+pause-grow-minutes: 5
+
+# Welt
+border-start: 50
+border-end: 1000
+
+# Optionen (auch im Menue /pharao schaltbar)
+distance: true
+kill-display: true
+curse-ban: true
+teleport-start: true

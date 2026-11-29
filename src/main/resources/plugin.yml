@@ -1,0 +1,14 @@
+name: Pharao
+version: "1.0"
+main: de.pharao.Pharao
+api-version: "26.3"
+description: Der Fluch des Pharao - Jagd im Wuestensand
+commands:
+  pharao:
+    description: Oeffnet das Pharao-Menue oder steuert das Spiel
+    usage: /pharao [menu|start|stop|skip]
+    aliases: [pharaoh]
+    permission: pharao.admin
+permissions:
+  pharao.admin:
+    default: op
